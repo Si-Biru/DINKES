@@ -1,0 +1,236 @@
+body {
+  background-color: #f5f8fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container-masukan {
+  width: 90%;
+  max-width: 600px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container-masukan h2 {
+  text-align: center;
+  color: #0a2a45;
+  margin-bottom: 25px;
+}
+
+form label {
+  font-weight: 600;
+  color: #0a2a45;
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+  outline: none;
+  resize: vertical;
+  min-height: 50px;
+}
+
+form textarea:focus {
+  border-color: #0cbba0;
+  box-shadow: 0 0 6px rgba(12, 187, 160, 0.3);
+}
+
+.btn-submit {
+  display: block;
+  width: 100%;
+  background-color: #0cbba0;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #099d86;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-back {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #e5e7eb;
+  color: #333;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  background-color: #d1d5db;
+  transform: scale(1.03);
+}
+
+.btn-submit {
+  background-color: #0cbba0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  background-color: #0aa78f;
+  transform: scale(1.02);
+}
+
+.alert-success {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #a7f3d0;
+}
+
+@media (max-width: 600px) {
+  .container-masukan {
+    padding: 25px;
+  }
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #fca5a5;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ====== FLOATING LABEL DARI TENGAH KE ATAS ====== */
+/* === FLOATING LABEL DI DALAM INPUT === */
+.floating-group {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+/* Input field */
+.floating-group input {
+  width: 100%;
+  font-size: 18px;
+  padding: 18px 12px 8px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  background: transparent;
+  transition: all 0.3s ease;
+  color: #0a2a45;
+}
+
+/* Fokus efek */
+.floating-group input:focus {
+  border-color: #0cbba0;
+  box-shadow: 0 0 6px rgba(12, 187, 160, 0.25);
+}
+
+/* Label di dalam input */
+.floating-group label {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  font-size: 17px;
+  color: #777;
+  pointer-events: none;
+  background-color: #fff;
+  padding: 0 6px;
+  transition: all 0.3s ease;
+}
+
+/* Saat fokus atau input terisi → label naik */
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label {
+  top: -9px;
+  left: 10px;
+  font-size: 13px;
+  color: #0cbba0;
+  font-weight: 600;
+}
+
+/* ===== TRANSISI HALAMAN ===== */
+.fade {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.fade.show {
+  opacity: 1;
+}
+
+/* Tambahan: animasi saat halaman masuk */
+body {
+  opacity: 0;
+  animation: fadeInPage 0.6s ease forwards;
+}
+
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-group a {
+  text-decoration: none;
+}
+
+.btn-group a.btn-back {
+  background-color: #e5e7eb;
+  color: #333;
+  border-radius: 8px;
+  padding: 10px 20px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-group a.btn-back:hover {
+  background-color: #d1d5db;
+  transform: scale(1.03);
+}
+
+/* ===== TRANSISI HALAMAN ===== */
+body {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+body.show {
+  opacity: 1;
+}
+
+body.fade {
+  opacity: 0;
+}
+
